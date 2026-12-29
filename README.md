@@ -11,6 +11,6 @@
 
 The HUD shows **Online** once the game joins. If the host restarts, leave your game open. The launcher retries automatically. You can also open **F8**, select **Life In Miami City** when it comes online, and click **Reconnect**. Your open game keeps its live position. A new game session starts from Miami's shared Free Roam checkpoint in an isolated profile.
 
-Enter **/commands** to see supported commands. **/me**, **/do**, and **/ooc** are available after the host updates. **/tx** and **/txadmin** show read-only server diagnostics.
+Enter **/commands** to see supported commands. **/me**, **/do**, and **/ooc** are available through the chat resource. **/badmin** shows Biscayne Administration status.
 
 The launcher now has a black and gray Play, Servers, Installations and Lobby layout. Its first-stage character creator saves a name and one of eight starting character models to the BiscayneMP host. The model change in the game still needs hands-on verification; face sliders, body morphs, individual clothing pieces, and item catalogs are not yet supported. The host saves characters and positions separately by launcher profile.
