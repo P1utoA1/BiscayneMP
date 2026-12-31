@@ -1,10 +1,10 @@
-# BiscayneMP 0.2.12 preview
+# BiscayneMP 0.2.13 preview
 
-[Download the Windows test build](https://github.com/P1utoA1/BiscayneMP/releases/tag/v0.2.12)
+[Download the Windows test build](https://github.com/P1utoA1/BiscayneMP/releases/tag/v0.2.13)
 
 ## Join Life In Miami City
 
-1. Download **BiscayneMP-0.2.12-win-x64.zip** and extract the whole ZIP into a new folder.
+1. Download **BiscayneMP-0.2.13-win-x64.zip** and extract the whole ZIP into a new folder.
 2. Install the [.NET 9 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) if Windows requests it. Bring your own compatible GTA VI files and Tequila, Vodka, or Vodka Continued runtime.
 3. Open **BiscayneLauncher.exe**. In **Installations**, enter your own player name and choose your runtime and game executable.
 4. In **Play**, wait for **Life In Miami City** to show **Online**, then choose **Join multiplayer**. Keep BiscayneMP open while the game runs. Windowed or borderless mode is needed for its chat and F8 overlay.
