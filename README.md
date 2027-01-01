@@ -1,25 +1,23 @@
-# BiscayneMP 0.2.18
+# BiscayneMP 0.2.19 preview
 
-[Download the Windows client](https://github.com/P1utoA1/BiscayneMP/releases/tag/v0.2.18)
+[Download BiscayneMP for Windows](https://github.com/P1utoA1/BiscayneMP/releases/tag/v0.2.19)
 
-## BiscayneMP multiplayer
+BiscayneMP runs its own multiplayer launcher, server, relay, game client, protocol, and resources. SixM is used only for optional browser account sign-in.
 
-BiscayneMP owns the launcher, Life In Miami City server, relay, protocol, client plugin, resources, and join flow. Joining from BiscayneMP connects to a BiscayneMP server; it does not launch or join a SixM server.
+## What changed
 
-SixM is available only for optional browser account sign-in. BiscayneMP character and position saves are currently keyed to the local BiscayneMP profile. They are not yet linked to the SixM account or synced across devices.
+- Loading-screen focus tracking recognizes the GTA VI game process launched by Vodka or Vodka Continued, so a separate game window no longer causes BiscayneMP to pause its video and audio.
+- Vodka Continued sessions keep DLSS upscaling and disable frame generation for the BiscayneMP launch after the previous GPU device-reset error. The player's Vodka settings file is unchanged.
+- The five-minute loading-signal failsafe and user-selected loading media are retained.
 
 ## Install and join
 
-1. Download and extract the ZIP into a new folder.
-2. Install the [.NET 9 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) if Windows asks for it.
-3. In BiscayneLauncher.exe, set your GTA VI folder and compatible game runtime under **Installations**.
-4. Select **Life In Miami City** and choose **Join multiplayer**. Keep BiscayneMP open while the game runs.
-5. In game, **T** opens command chat, **/** opens the command entry, and **F8** opens the BiscayneMP server panel. `/players` requests the player list.
+1. Download and extract the Windows ZIP.
+2. Install the .NET 9 Desktop Runtime for Windows x64 if Windows asks for it.
+3. In BiscayneLauncher.exe, choose your installed game and supported runtime under **Installations**.
+4. Select **Life In Miami City** and click **Join multiplayer**. Keep BiscayneMP open while the game runs.
+5. Press **T** for command chat, **/** for command entry, or **F8** for the BiscayneMP server panel.
 
-The host and players need compatible BiscayneMP client/server builds. A local host health check passed for this release; multiplayer gameplay has not been verified here.
+## Verification
 
-## Verification and limitations
-
-The launcher and server/client builds completed, and the release ZIP has a published SHA-256 checksum. Combat, multiplayer appearance replication, audio/loading media, and account-linked saves have not been verified as working. SixM browser sign-in does not currently provide BiscayneMP save identity.
-
-The public ZIP contains user-facing client files and setup notes. Private source, saved characters, local profile credentials, and host server data are not included.
+The launcher and client package built successfully, and the bundled server loaded all 11 resources. The game has not been relaunched after the GPU reset, so the GPU crash still needs an in-game retry. The public release includes a ZIP and SHA-256 file. Remote multiplayer gameplay is not certified by this build.
