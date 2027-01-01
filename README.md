@@ -1,26 +1,25 @@
-# BiscayneMP 0.2.17
+# BiscayneMP 0.2.18
 
-[Download the Windows client](https://github.com/P1utoA1/BiscayneMP/releases/tag/v0.2.17)
+[Download the Windows client](https://github.com/P1utoA1/BiscayneMP/releases/tag/v0.2.18)
 
-## What changed
+## BiscayneMP multiplayer
 
-- Movement updates and the player roster now use separate send rates. Position and appearance updates remain on the high-rate movement path; the roster refreshes once per second.
-- The server sends a five-second heartbeat and estimates round-trip time and clock offset. Client movement interpolation adapts within a 33–100 ms window.
-- Character saves and position checkpoints use bounded ordered workers, keeping disk writes out of the simulation loop and returning save errors to the client.
-- Optional diagnostics now include per-resource and per-event duration percentiles.
-- Added typed BiscayneMP runtime contracts for entity transforms, synchronized actions, and audio. These contracts document adapter boundaries; they do not add missing game or launcher APIs.
+BiscayneMP owns the launcher, Life In Miami City server, relay, protocol, client plugin, resources, and join flow. Joining from BiscayneMP connects to a BiscayneMP server; it does not launch or join a SixM server.
+
+SixM is available only for optional browser account sign-in. BiscayneMP character and position saves are currently keyed to the local BiscayneMP profile. They are not yet linked to the SixM account or synced across devices.
 
 ## Install and join
 
-1. Extract the ZIP into a new folder.
-2. Install the [.NET 9 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) if Windows asks for it. Use your own compatible GTA VI files and Tequila, Vodka, or Vodka Continued runtime.
-3. Open `BiscayneLauncher.exe`, set your player name and game/runtime in **Installations**, then choose **Life In Miami City** and **Join multiplayer**.
-4. Keep BiscayneMP open while the game runs. In the world, press **T** and enter `/players`; **/** opens command chat and **F8** opens the server panel.
+1. Download and extract the ZIP into a new folder.
+2. Install the [.NET 9 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) if Windows asks for it.
+3. In BiscayneLauncher.exe, set your GTA VI folder and compatible game runtime under **Installations**.
+4. Select **Life In Miami City** and choose **Join multiplayer**. Keep BiscayneMP open while the game runs.
+5. In game, **T** opens command chat, **/** opens the command entry, and **F8** opens the BiscayneMP server panel. `/players` requests the player list.
 
-The server and each client need matching protocol 3 builds. Players on older 0.2.16 builds cannot join a 0.2.17 server.
+The host and players need compatible BiscayneMP client/server builds. A local host health check passed for this release; multiplayer gameplay has not been verified here.
 
-## What still needs live testing
+## Verification and limitations
 
-This package has been built, but gameplay, multiplayer timing, character saves, combat, loading media, and audio have not been verified in a live game. The runtime contracts are not a concrete game adapter: combat synchronization, NPC/world ownership, voice capture/playback, and universal loading-screen interception are not claimed as working. Movement still uses TCP, so packet loss or head-of-line blocking can add delay.
+The launcher and server/client builds completed, and the release ZIP has a published SHA-256 checksum. Combat, multiplayer appearance replication, audio/loading media, and account-linked saves have not been verified as working. SixM browser sign-in does not currently provide BiscayneMP save identity.
 
-The client download does not contain private source, saved characters, profile credentials, or server data. The host needs the matching server build; each player should use their own launcher profile and key.
+The public ZIP contains user-facing client files and setup notes. Private source, saved characters, local profile credentials, and host server data are not included.
