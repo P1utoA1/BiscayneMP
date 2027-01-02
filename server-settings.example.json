@@ -1,0 +1,9 @@
+{
+  "clock": null,
+  "weather": null,
+  "traffic": 100,
+  "pedestrians": 100,
+  "police_enabled": true,
+  "max_wanted_stars": 6,
+  "busy_traffic": null
+}
